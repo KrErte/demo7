@@ -1,0 +1,12 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+  flyway:
+    enabled: true
+
+logging:
+  level:
+    ee.arveai: INFO
+    org.springframework.web: INFO
